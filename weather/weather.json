@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
-  "breadthAbove20Pct": 32.6,
-  "breadthAbove50Pct": 34.39,
-  "breadthAbove200Pct": 47.2,
-  "spyVs200dmaPct": -2.24,
-  "qqqVs200dmaPct": -2.83,
-  "iwmVs200dmaPct": -5.4
+  "date": "2026-12-18",
+  "breadthAbove20Pct": 42.15,
+  "breadthAbove50Pct": 41.75,
+  "breadthAbove200Pct": 50.0,
+  "spyVs200dmaPct": -1.15,
+  "qqqVs200dmaPct": -1.34,
+  "iwmVs200dmaPct": -4.74
 }
